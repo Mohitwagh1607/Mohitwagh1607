@@ -1,3 +1,9 @@
+# Hello, I'm Mohit Wagh 👋
+
+Welcome to my portfolio! I am currently expanding my knowledge in Fundamentals of Cyber Security and working on technical projects like Application and real world based problem solving AI and Also learning about Cyber-security Basics and python, Java, Javascript, MYSQL and Generic Writing. 
+
+Below is my latest article on modern cybersecurity architecture.
+
 # Demystifying Zero Trust Architecture: The New Standard in Cyber Security
 
 ## Introduction: The Fall of the Castle-and-Moat
