@@ -49,3 +49,15 @@ Zero Trust effectively mitigates these modern risks by shifting the primary focu
 
 ## Conclusion
 As cyber threats continue to evolve in both volume and sophistication, relying on outdated, perimeter-centric security models is a recipe for disaster. Zero Trust Architecture offers a highly resilient, scalable, and modern approach to safeguarding digital assets. By rigorously enforcing continuous verification, strictly minimizing access privileges, and assuming a constant state of internal and external threat, organizations can successfully protect their most valuable data in a complex, borderless digital world. Embracing Zero Trust is not just a routine technical upgrade; it is an essential evolution in the very fundamentals of cybersecurity.
+
+
+---
+
+## 🎥 My Cybersecurity Video Presentation
+**Topic: Zero Trust Architecture: Transitioning from Perimeter Security to Micro-segmentation**
+
+Click the image below to watch my full video presentation for the Cisco Cybersecurity Essentials course:
+
+[![Zero Trust Architecture Video](https://img.youtube.com/vi/35i9XA4-4NE?si=luLgZTB4FbtiajDx/maxresdefault.jpg)](https://www.youtube.com/watch?v=35i9XA4-4NE?si=luLgZTB4FbtiajDx)
+
+---
